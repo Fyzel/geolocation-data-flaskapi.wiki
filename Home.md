@@ -1,7 +1,7 @@
 # Welcome
 Welcome to the geolocation-data-flaskapi wiki!
 
-The Swagger API documentation is available at http://localhost:8888/geolocation/ by default. It provides a web based interface to test and use your microservices.
+The Swagger API documentation is available at http://localhost.localdomain:5000/geolocation/ by default. It provides a web based interface to test and use your microservices.
 
 ![Interface methods](https://github.com/Fyzel/geolocation-data-flaskapi/blob/master/static/images/swagger-ui.png)
 
