@@ -5,7 +5,7 @@ The Swagger API documentation is available at http://localhost.localdomain:5000/
 
 ![Interface methods](https://github.com/Fyzel/geolocation-data-flaskapi/blob/master/static/images/swagger-ui.png)
 
-Please note that the code will auto-generate the database if the following GRANTS are provided in for teh user in mariadb.
+Please note that the code will auto-generate the database if the following GRANTS are provided in for the user in mariadb.
 
 ```sql
 GRANT DELETE ON Geolocation.* TO 'geolocation-api'@'localhost';
